@@ -1,36 +1,21 @@
 class Driver {
     public static void main(String[] args) {
 
-        Point[] points = {
-            new Point(1, 2),
-            new Point(3, 4),
-            new Point(1, 2),
-            new Point(5, 6),
-            new Point(3, 4),
-            new Point(7, 8)
-        };
+        Fraction f1 = new Fraction(1, 2);
+        Fraction f2 = new Fraction(2, 4);
+        Fraction f3 = new Fraction(3, 6);
+        Fraction f4 = new Fraction(5, 10);
+        Fraction f5 = new Fraction(3, 4);
 
-        int distinct = 0;
+        System.out.println("Fraction 1: " + f1);
+        System.out.println("Fraction 2: " + f2);
+        System.out.println("Fraction 3: " + f3);
+        System.out.println("Fraction 4: " + f4);
+        System.out.println("Fraction 5: " + f5);
 
-        for (int i = 0; i < points.length; i++) {
-
-            boolean found = false;
-
-            for (int j = 0; j < i; j++) {
-                if (points[i].equals(points[j])) {
-                    found = true;
-                    break;
-                }
-            }
-
-            if (!found)
-                distinct++;
-        }
-
-        System.out.println("Points:");
-        for (Point p : points)
-            System.out.println(p);
-
-        System.out.println("Distinct: " + distinct);
+        System.out.println("f1 equals f2: " + f1.equals(f2));
+        System.out.println("f1 equals f3: " + f1.equals(f3));
+        System.out.println("f1 equals f4: " + f1.equals(f4));
+        System.out.println("f1 equals f5: " + f1.equals(f5));
     }
 }
